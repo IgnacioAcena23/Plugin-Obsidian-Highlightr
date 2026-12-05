@@ -2,8 +2,6 @@
 
 **Highlightr** es un plugin minimalista para Obsidian que facilita el resaltado de texto mediante códigos de color desde un menú contextual, la paleta de comandos o atajos de teclado, con soporte para múltiples estilos visuales y colores totalmente personalizables.
 
-> **Versión:** 1.2.2 · **Obsidian mínimo:** 0.12.8 · **Compatibilidad:** Escritorio y móvil · **Autor:** [chetachi](https://github.com/chetachiezikeuzor)
-
 ---
 
 ## ¿Qué puede hacer este plugin?
@@ -19,12 +17,29 @@ Puedes aplicar resaltados de color en el editor de Obsidian de tres maneras:
   - Abre el menú desplegable de colores directamente en la posición actual del cursor (el editor debe tener el foco).
 - **Comandos individuales por color y atajos de teclado:**
   - Cada color configurado genera su propio comando en Obsidian (por ejemplo, `Yellow`, `Pink`, `Blue`, etc.), al que puedes asignarle un atajo de teclado personalizado desde la configuración de Obsidian.
+- **Comandos individuales por color:**
+  - Cada color configurado genera su propio comando en Obsidian (por ejemplo, `Yellow`, `Pink`, `Blue`, etc.).
   - Si ejecutas el comando con texto seleccionado, lo envuelve con la etiqueta `<mark>` correspondiente; si el texto seleccionado ya tiene ese resaltado, lo quita (comportamiento _toggle_). Si no hay texto seleccionado, inserta las etiquetas `<mark></mark>` y deja el cursor en su interior.
   - También incluye el comando **Remove highlight** para limpiar los resaltados (`<mark style="...">`, `<mark class="...">` y `</mark>`) de cualquier texto seleccionado.
 
 ---
 
 ### 2. Elegir el método de resaltado
+
+### 2. Personalizar atajos de teclado para cada color
+
+Puedes asignar **atajos de teclado personalizados a cada color** (tanto a los predeterminados como a los que tú crees), así como a **Open Highlightr** y **Remove highlight**:
+
+1. Abre **Configuración** en Obsidian (`Ctrl + ,` o `Cmd + ,`).
+2. Ve a la pestaña **Atajos de teclado** (*Hotkeys*).
+3. Escribe `Highlightr` en el buscador para ver todos los comandos disponibles (por ejemplo, `Highlightr: Yellow`, `Highlightr: Pink`, `Highlightr: Open Highlightr`, `Highlightr: Remove highlight`, etc.).
+4. Pulsa el icono de `+` junto al color deseado y presiona la combinación de teclas que quieras usar.
+
+> **Tip:** Como cada color funciona como *toggle* cuando el texto ya está resaltado, puedes usar el mismo atajo para aplicar y quitar rápidamente un color específico sin abrir ningún menú.
+
+---
+
+### 3. Elegir el método de resaltado
 
 En los ajustes del plugin (**Choose highlight method**) puedes elegir cómo se guarda el HTML del resaltado en tus notas Markdown:
 
@@ -35,7 +50,6 @@ En los ajustes del plugin (**Choose highlight method**) puedes elegir cómo se g
   ```
 
   _Ventaja:_ Tus notas conservan los colores al exportarlas o abrirlas fuera de Obsidian sin depender de hojas de estilo externas.
-
 - **`css-classes`:** Usa clases CSS específicas por color, por ejemplo:
 
   ```html
@@ -49,21 +63,25 @@ En los ajustes del plugin (**Choose highlight method**) puedes elegir cómo se g
 
 ### 3. Personalizar el estilo visual del resaltado
 
+### 4. Personalizar el estilo visual del resaltado
+
 Desde **Choose highlight style** puedes cambiar la apariencia de los resaltados en toda la aplicación (con vista previa incluida en los ajustes):
 
-| Estilo                        | Descripción                                                                                |
-| :---------------------------- | :----------------------------------------------------------------------------------------- |
-| **`none`** _(predeterminado)_ | Resaltado clásico estándar.                                                                |
-| **`lowlight`**                | Resaltado bajo que cubre únicamente la parte inferior del texto (estilo subrayado grueso). |
-| **`floating`**                | Línea de color flotante situada por debajo de la línea de texto.                           |
-| **`rounded`**                 | Resaltado con esquinas redondeadas.                                                        |
-| **`realistic`**               | Resaltado con bordes orgánicos asimétricos que imitan el trazo de un marcador real.        |
+| Estilo                                  | Descripción                                                                                |
+| :-------------------------------------- | :------------------------------------------------------------------------------------------ |
+| **`none`** _(predeterminado)_ | Resaltado clásico estándar.                                                               |
+| **`lowlight`**                  | Resaltado bajo que cubre únicamente la parte inferior del texto (estilo subrayado grueso). |
+| **`floating`**                  | Línea de color flotante situada por debajo de la línea de texto.                          |
+| **`rounded`**                   | Resaltado con esquinas redondeadas.                                                         |
+| **`realistic`**                 | Resaltado con bordes orgánicos asimétricos que imitan el trazo de un marcador real.       |
 
 _(Nota: Algunos temas de Obsidian pueden sobrescribir los estilos CSS del plugin)._
 
 ---
 
 ### 4. Gestionar, crear, reordenar y eliminar colores
+
+### 5. Gestionar, crear, reordenar y eliminar colores
 
 Highlightr incluye **9 colores predeterminados** (con transparencia `A6` en formato HEXA):
 
